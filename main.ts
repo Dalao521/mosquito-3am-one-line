@@ -1,4 +1,4 @@
-// The Mosquito That Found You at 3 A.M.: One Line
+// The Mosquito That Found You at 3 A.M.: One Line — entry by @dalao521
 // Writes the 89-character line to /output/entry.txt for the judge harness.
 import { mkdirSync, writeFileSync } from "node:fs";
 
